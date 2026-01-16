@@ -13,7 +13,7 @@ def add_salary_columns(df, salary_col="salary"):
         s = s.lower().strip()
 
         if "thỏa thuận" in s or "thoả thuận" in s:
-            return [np.nan, np.nan, np.nan]
+            return [np.nan, np.nan, "NEGOTIABLE"]
 
         unit = "USD" if ("usd" in s or "$" in s) else "VND"
         nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", s)]
