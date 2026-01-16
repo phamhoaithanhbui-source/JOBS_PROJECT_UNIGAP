@@ -1,0 +1,11 @@
+2026-01-16 13:56:48,077 - INFO - ========== ETL JOB START ==========
+2026-01-16 13:56:48,077 - INFO - Extracting data from CSV
+2026-01-16 13:56:48,078 - INFO - Reading file: C:\Users\HOAI THANH\OneDrive\Desktop\DATA MATERIAL\Mini project\data.csv
+2026-01-16 13:56:48,090 - INFO - Fixing Vietnamese encoding
+2026-01-16 13:56:48,099 - INFO - Validating schema
+2026-01-16 13:56:48,099 - INFO - Transforming salary
+2026-01-16 13:56:48,196 - INFO - Transforming address
+2026-01-16 13:56:48,318 - INFO - Grouping job titles
+2026-01-16 13:56:48,323 - INFO - Loading data into Postgres
+2026-01-16 13:56:48,364 - INFO - Loading 1933 rows into jobs_clean
+2026-01-16 13:56:48,687 - INFO - ========== ETL JOB SUCCESS ==========
